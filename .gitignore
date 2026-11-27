@@ -1,0 +1,10 @@
+# Credenciais reais (NUNCA subir para o Git)
+.env
+
+# Arquivos de sistema e temporários
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
