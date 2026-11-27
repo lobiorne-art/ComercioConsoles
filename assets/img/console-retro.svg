@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6a1b9a"/><stop offset="1" stop-color="#ff6f00"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <rect x="110" y="110" width="180" height="80" rx="40" fill="#ffffff" opacity="0.92"/>
+  <rect x="140" y="140" width="40" height="12" rx="3" fill="#333"/>
+  <rect x="154" y="126" width="12" height="40" rx="3" fill="#333"/>
+  <circle cx="235" cy="132" r="9" fill="#333"/>
+  <circle cx="258" cy="154" r="9" fill="#333"/>
+  <text x="200" y="245" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#ffffff">RETRÔ</text>
+</svg>

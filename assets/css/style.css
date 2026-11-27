@@ -1,0 +1,11 @@
+/* Ajustes simples por cima do Bootstrap */
+body { background: #f4f6f9; }
+
+.card-produto { transition: transform .15s, box-shadow .15s; }
+.card-produto:hover { transform: translateY(-4px); box-shadow: 0 6px 16px rgba(0,0,0,.15); }
+
+.img-produto { height: 180px; object-fit: cover; }
+.img-detalhe { max-height: 380px; object-fit: cover; width: 100%; }
+.img-mini { width: 60px; height: 45px; object-fit: cover; border-radius: 4px; }
+
+.preco { font-size: 1.3rem; font-weight: bold; color: #198754; }
